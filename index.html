@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aetheris AI | Next-Gen AI Websites, Chatbots & Autonomous Agents</title>
+    <meta name="description" content="Aetheris AI is a premium design and development agency crafting custom AI-powered web applications, intelligent chatbots, autonomous agents, and automated workflows.">
+    
+    <!-- Google Fonts: Outfit & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Spline 3D Viewer Script (Preloaded but commented out. Uncomment and edit the spline url in main.js/index.html to activate) -->
+    <!-- <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.91/build/spline-viewer.js"></script> -->
+</head>
+<body>
+    <!-- Top glowing gradient orbs for background depth -->
+    <div class="glow-orb" id="orb-1"></div>
+    <div class="glow-orb" id="orb-2"></div>
+
+    <!-- Header Navigation -->
+    <header class="navbar" id="global-nav">
+        <div class="navbar-container">
+            <a href="#" class="nav-logo" id="nav-logo-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" stroke="url(#logo-grad)" stroke-width="2.5" />
+                    <circle cx="12" cy="12" r="4" fill="url(#logo-grad)" />
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#0071e3" />
+                            <stop offset="100%" stop-color="#86257b" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Aetheris AI</span>
+            </a>
+            
+            <nav class="nav-links" id="main-navigation">
+                <a href="#services" class="nav-link-item">Services</a>
+                <a href="#calculator" class="nav-link-item">Calculator</a>
+                <a href="#process" class="nav-link-item">Process</a>
+                <a href="#contact" class="nav-link-item">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-secondary btn-sm" id="nav-cta-btn">Get Started</a>
+                <button class="menu-toggle" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav" id="mobile-nav-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#services" class="mobile-nav-item">Services</a>
+            <a href="#calculator" class="mobile-nav-item">Calculator</a>
+            <a href="#process" class="mobile-nav-item">Process</a>
+            <a href="#contact" class="mobile-nav-item">Contact</a>
+            <a href="#contact" class="btn btn-primary" style="margin-top: 2rem; width: 100%; text-align: center;">Get Started</a>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="section-container hero-container">
+                <div class="hero-content reveal-on-scroll">
+                    <span class="hero-badge">AI Agency of the Future</span>
+                    <h1 class="hero-title">We build the intelligence that builds your future.</h1>
+                    <p class="hero-subtitle">Engineering bespoke AI web applications, hyper-intelligent chatbots, and autonomous agents that transform raw operational potential into automated value.</p>
+                    <div class="hero-actions">
+                        <a href="#calculator" class="btn btn-primary">Calculate Project</a>
+                        <a href="#services" class="btn btn-tertiary">
+                            <span>Explore Capabilities</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- 3D Canvas / Visual Container -->
+                <!-- FLEXIBLE NOTE: Simply replace the fallback-sphere with <spline-viewer url="your-spline-link-here"></spline-viewer> when ready -->
+                <div class="hero-visual reveal-on-scroll" id="hero-3d-container">
+                    <div class="spline-fallback" id="spline-fallback-element">
+                        <div class="fallback-glow"></div>
+                        <div class="neural-sphere">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                            <div class="sphere-core"></div>
+                        </div>
+                        <div class="fallback-floating-info">
+                            <span class="pulse-dot"></span>
+                            <span>Interactive Fallback (Spline-ready)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-label">Capabilities</h2>
+                    <h3 class="section-title">The Suite of Intelligent Solutions.</h3>
+                    <p class="section-subtitle">We design and integrate custom artificial intelligence layers engineered to solve high-friction bottlenecks.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1: AI Websites -->
+                    <div class="service-card reveal-on-scroll" id="service-web">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h4 class="service-title-text">AI Web Applications</h4>
+                        <p class="service-description">Full-stack modern platforms engineered with custom generative AI models, semantic search capabilities, and highly dynamic user interfaces.</p>
+                        <ul class="service-features">
+                            <li>Semantic Search Integration</li>
+                            <li>Personalized User Journeys</li>
+                            <li>Next.js/React Enterprise Architecture</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2: AI Chatbots -->
+                    <div class="service-card reveal-on-scroll" id="service-chat">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-title-text">Intelligent Conversational Systems</h4>
+                        <p class="service-description">Advanced RAG-driven (Retrieval-Augmented Generation) chatbots trained on your internal documentation, delivering context-aware support and sales.</p>
+                        <ul class="service-features">
+                            <li>Pre-trained on Enterprise Data</li>
+                            <li>Instant Customer Success Resolving</li>
+                            <li>Multilingual & Omni-channel Deployment</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3: AI Agents -->
+                    <div class="service-card reveal-on-scroll" id="service-agent">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                            </svg>
+                        </div>
+                        <h4 class="service-title-text">Autonomous Agent Networks</h4>
+                        <p class="service-description">AI workers capable of logical reasoning, tool execution, API calls, and collaborative task completion to completely automate complex back-office roles.</p>
+                        <ul class="service-features">
+                            <li>Multi-Agent Orchestration</li>
+                            <li>Automatic API Interactivity</li>
+                            <li>Self-Correcting Execution Paths</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4: Automation -->
+                    <div class="service-card reveal-on-scroll" id="service-automation">
+                        <div class="card-glow"></div>
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h4 class="service-title-text">Cognitive Process Automation</h4>
+                        <p class="service-description">Integrate intelligence directly into your existing stack (Slack, HubSpot, Salesforce, Stripe) to execute data filtering, translation, and enrichment.</p>
+                        <ul class="service-features">
+                            <li>Zero-Maintenance Background Pipes</li>
+                            <li>LLM-Powered Data Structuring</li>
+                            <li>Custom Webhook Ecosystems</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Pricing Calculator Section -->
+        <section class="calculator-section" id="calculator">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-label">Configuration</h2>
+                    <h3 class="section-title">Design Your Intelligence Package.</h3>
+                    <p class="section-subtitle">Select the modules and scope required for your business. Receive an instant estimate, completely tailored to your operational needs.</p>
+                </div>
+
+                <div class="calculator-wrapper reveal-on-scroll">
+                    <div class="calc-panel config-panel">
+                        <h4 class="panel-title">1. Choose Capabilities</h4>
+                        
+                        <div class="calc-options-group">
+                            <!-- Option 1 -->
+                            <label class="calc-option-card checked" for="calc-web">
+                                <input type="checkbox" id="calc-web" checked data-price="4500" data-duration="3">
+                                <span class="custom-checkbox"></span>
+                                <div class="option-content">
+                                    <span class="option-title">AI-Powered Web Application</span>
+                                    <span class="option-desc">Custom responsive website + integrated AI models</span>
+                                </div>
+                                <span class="option-price">+$4,500</span>
+                            </label>
+                            
+                            <!-- Option 2 -->
+                            <label class="calc-option-card" for="calc-chat">
+                                <input type="checkbox" id="calc-chat" data-price="2500" data-duration="2">
+                                <span class="custom-checkbox"></span>
+                                <div class="option-content">
+                                    <span class="option-title">Retrieval-Augmented Chatbot (RAG)</span>
+                                    <span class="option-desc">Custom knowledge base trained chatbot for support/sales</span>
+                                </div>
+                                <span class="option-price">+$2,500</span>
+                            </label>
+
+                            <!-- Option 3 -->
+                            <label class="calc-option-card" for="calc-agent">
+                                <input type="checkbox" id="calc-agent" data-price="6000" data-duration="4">
+                                <span class="custom-checkbox"></span>
+                                <div class="option-content">
+                                    <span class="option-title">Autonomous Agent & Workflows</span>
+                                    <span class="option-desc">Task execution, API chains, self-operating logic loops</span>
+                                </div>
+                                <span class="option-price">+$6,000</span>
+                            </label>
+                        </div>
+
+                        <h4 class="panel-title" style="margin-top: 2rem;">2. Add Integration Depth</h4>
+                        <div class="calc-options-group row-group">
+                            <label class="calc-pill" for="addon-db">
+                                <input type="checkbox" id="addon-db" data-price="1200" data-duration="1">
+                                <span>Vector Database Storage (+$1,200)</span>
+                            </label>
+                            <label class="calc-pill" for="addon-apis">
+                                <input type="checkbox" id="addon-apis" data-price="1500" data-duration="1">
+                                <span>CRM / API Syncing (+$1,500)</span>
+                            </label>
+                            <label class="calc-pill" for="addon-voice">
+                                <input type="checkbox" id="addon-voice" data-price="2000" data-duration="2">
+                                <span>Voice AI Integration (+$2,000)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="calc-panel summary-panel">
+                        <div class="summary-gradient-bg"></div>
+                        <h4 class="panel-title">Project Estimate</h4>
+                        
+                        <div class="summary-cost-display">
+                            <span class="cost-currency">$</span>
+                            <span class="cost-val" id="estimate-price">4,500</span>
+                            <span class="cost-suffix">USD</span>
+                        </div>
+
+                        <div class="summary-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">Estimated Delivery</span>
+                                <span class="metric-value" id="estimate-time">3 Weeks</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">Ongoing Maintenance</span>
+                                <span class="metric-value" id="estimate-support">$199 / mo</span>
+                            </div>
+                        </div>
+
+                        <hr class="summary-divider">
+
+                        <ul class="summary-list" id="calc-summary-list">
+                            <li><span class="bullet"></span>AI-Powered Web Application</li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn-primary btn-block" id="calc-submit-btn">Secure Build Queue</a>
+                        <p class="summary-note">Prices are estimates. Final scope is refined during technical alignment session.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process timeline Section -->
+        <section class="process-section" id="process">
+            <div class="section-container">
+                <div class="section-header reveal-on-scroll">
+                    <h2 class="section-label">Execution</h2>
+                    <h3 class="section-title">Precision Pipeline.</h3>
+                    <p class="section-subtitle">How we move code, models, and interfaces from technical spec to production deployment.</p>
+                </div>
+
+                <div class="process-timeline reveal-on-scroll">
+                    <div class="timeline-progress-bar">
+                        <div class="timeline-progress-fill" id="timeline-indicator"></div>
+                    </div>
+                    
+                    <div class="timeline-step active" data-step="1">
+                        <div class="step-num">01</div>
+                        <h5 class="step-title">Architectural Draft</h5>
+                        <p class="step-desc">Mapping data pipelines, determining vector storage schema, and outlining security boundaries for model alignment.</p>
+                    </div>
+
+                    <div class="timeline-step" data-step="2">
+                        <div class="step-num">02</div>
+                        <h5 class="step-title">Ingestion & Training</h5>
+                        <p class="step-desc">Cleaning knowledge bases, setting system prompt parameters, and embedding core contexts via RAG.</p>
+                    </div>
+
+                    <div class="timeline-step" data-step="3">
+                        <div class="step-num">03</div>
+                        <h5 class="step-title">System Interconnection</h5>
+                        <p class="step-desc">Connecting APIs, designing database hooks, and crafting state-of-the-art visual frontends.</p>
+                    </div>
+
+                    <div class="timeline-step" data-step="4">
+                        <div class="step-num">04</div>
+                        <h5 class="step-title">Stress-Testing & Launch</h5>
+                        <p class="step-desc">Performing model evaluation tests for hallucination rates and scaling parameters, then deploying to production.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Form / Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal-on-scroll">
+                        <h2 class="section-label">Connection</h2>
+                        <h3 class="contact-headline">Let's build something beautiful.</h3>
+                        <p class="contact-desc">Ready to inject automation and language intelligence into your project? Drop us your details, and we'll reply with a custom scope recommendation within one business day.</p>
+                        
+                        <div class="contact-direct">
+                            <div class="direct-item">
+                                <span class="direct-label">Email us directly</span>
+                                <a href="mailto:hello@aetheris.ai" class="direct-link">hello@aetheris.ai</a>
+                            </div>
+                            <div class="direct-item">
+                                <span class="direct-label">HQ Location</span>
+                                <span class="direct-text">San Francisco, California</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container reveal-on-scroll">
+                        <form class="contact-form" id="agency-contact-form">
+                            <div class="form-row">
+                                <div class="form-group floating-group">
+                                    <input type="text" id="contact-name" name="name" required placeholder=" ">
+                                    <label for="contact-name">Your Name</label>
+                                </div>
+                                <div class="form-group floating-group">
+                                    <input type="email" id="contact-email" name="email" required placeholder=" ">
+                                    <label for="contact-email">Email Address</label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group floating-group">
+                                <select id="contact-service" name="service" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="web-app">AI Web Application</option>
+                                    <option value="chatbot">Intelligent Chatbot</option>
+                                    <option value="agents">Autonomous AI Agents</option>
+                                    <option value="custom">Full Suite System</option>
+                                </select>
+                                <label for="contact-service" class="select-label">Select Service Interest</label>
+                            </div>
+
+                            <div class="form-group floating-group">
+                                <textarea id="contact-message" name="message" required placeholder=" " rows="4"></textarea>
+                                <label for="contact-message">Tell us about your project requirements...</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                <span>Send Launch Request</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                        
+                        <!-- Success Message -->
+                        <div class="form-success-overlay" id="form-success-msg">
+                            <div class="success-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                </svg>
+                            </div>
+                            <h4>Request Received</h4>
+                            <p>We've logged your requirements. Our systems engineer will reach out directly to schedule a technical alignment call.</p>
+                            <button class="btn btn-secondary btn-sm" id="form-reset-btn" style="margin-top: 1rem;">Send another message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="url(#logo-grad-footer)" stroke-width="2.5" />
+                            <circle cx="12" cy="12" r="4" fill="url(#logo-grad-footer)" />
+                            <defs>
+                                <linearGradient id="logo-grad-footer" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#0071e3" />
+                                    <stop offset="100%" stop-color="#86257b" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>Aetheris AI</span>
+                    </a>
+                    <p class="footer-tagline">Architecting AI systems with Apple-like simplicity, pixel perfection, and extreme performance.</p>
+                </div>
+                
+                <div class="footer-links-grid">
+                    <div class="footer-link-col">
+                        <h6>Capabilities</h6>
+                        <a href="#services">Web Applications</a>
+                        <a href="#services">Chatbot Interfaces</a>
+                        <a href="#services">Agent Orchestration</a>
+                        <a href="#services">Workflow Integration</a>
+                    </div>
+                    <div class="footer-link-col">
+                        <h6>Agency</h6>
+                        <a href="#process">Our Process</a>
+                        <a href="#calculator">Pricing Tool</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#">Security Model</a>
+                    </div>
+                    <div class="footer-link-col">
+                        <h6>Connect</h6>
+                        <a href="mailto:hello@aetheris.ai">Email</a>
+                        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener">Twitter / X</a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <p class="copyright">2026 Aetheris AI Ltd</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Core -->
+    <script src="main.js"></script>
+</body>
+</html>
